@@ -3,11 +3,11 @@
 
 How to make a custom plugin in Kong using Docker Containers. This specific document gives an example of how to make a rate-limiting custom plugin that uses a redis-cluster as the counter for the runtime calls. Click this link to see the GitHub repository with the redis-rate-limiting plugin: https://github.wdf.sap.corp/Matrix/CustomRateLimitingPlugin
  
-Prerequisites
-•	Knowledge of how Docker containers work
-•	Knowledge of Kong
-•	Knowledge of Dockerfiles
-•	Uses an open source rcluster library (https://github.com/standsun/rcluster.lua)
+# Prerequisites
+* Knowledge of how Docker containers work
+* Knowledge of Kong
+* Knowledge of Dockerfiles
+* Uses an open source rcluster library (https://github.com/standsun/rcluster.lua)
  
 # Custom Plugin Steps
 First and foremost, Kong's documentation gives some description on how to make custom plugins. However, it does not go into how to make it with docker containers, and it can be difficult to read. Check out there documentation => https://getkong.org/docs/0.11.x/plugin-development/distribution/
