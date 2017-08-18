@@ -33,7 +33,7 @@ The resulting path should look like the following (going off of my redis-rate-li
 * redis-rate-limiting 
 * * kong 
 * * * plugins 
-* * * * redis-rate-limiting (the stuff in this folder will change depending on the custom plugin you're writing) 
+      * redis-rate-limiting (the stuff in this folder will change depending on the custom plugin you're writing) 
 * * * * * daos.lua
 * * * * * handler.lua
 * * * * * migrations 
