@@ -1,7 +1,7 @@
 **# Open API Interns Project - Rate Limiting Plugin with Redis Clusters**
 # Purpose
 
-How to make a custom plugin in Kong using Docker Containers. This specific document gives an example of how to make a rate-limiting custom plugin that uses a redis-cluster as the counter for the runtime calls. Click this link to see the GitHub repository with the redis-rate-limiting plugin: https://github.wdf.sap.corp/Matrix/CustomRateLimitingPlugin
+How to make a custom plugin in Kong using Docker Containers. This specific document gives an example of how to make a rate-limiting custom plugin that uses a redis-cluster as the counter for the runtime calls. Additional step by step process of how to code the rate limiting custom plugin with a redis cluster as its database is written later in the document.
  
 # Prerequisites
 * Knowledge of how Docker containers work
